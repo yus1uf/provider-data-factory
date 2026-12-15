@@ -1,0 +1,62 @@
+# docker compose up --build           Mongo + Redis + app (API and workers in one process)
+# docker compose --profile scale up --build --scale worker=3   ...plus 3 dedicated worker processes
+x-app-env: &app-env
+  NODE_ENV: production
+  LOG_LEVEL: info
+  MONGO_RAW_URI: mongodb://mongo:27017
+  MONGO_RAW_DB: provider_raw
+  MONGO_DOMAIN_URI: mongodb://mongo:27017
+  MONGO_DOMAIN_DB: provider_domain
+  REDIS_URL: redis://redis:6379
+  BATCH_SIZE: 50
+  WORKER_CONCURRENCY: 4
+  JOB_ATTEMPTS: 5
+  JOB_BACKOFF_MS: 1000
+
+services:
+  mongo:
+    image: mongo:7.0
+    ports: ["27017:27017"]
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:7.2-alpine
+    ports: ["6379:6379"]
+    # AOF so queued jobs survive a Redis restart
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  app:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      <<: *app-env
+      APP_ROLE: all
+    volumes:
+      # provider dumps for the seed script (read-only)
+      - ./data:/app/data:ro
+    depends_on:
+      mongo: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+  worker:
+    build: .
+    profiles: ["scale"]
+    environment:
+      <<: *app-env
+      APP_ROLE: worker
+    depends_on:
+      mongo: { condition: service_healthy }
+      redis: { condition: service_healthy }
+
+volumes:
+  mongo-data:
