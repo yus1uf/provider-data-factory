@@ -1,0 +1,255 @@
+[
+ {
+  "_id": {
+   "$oid": "6a607b4ca08982f2261e3941"
+  },
+  "domain": "talabat",
+  "endpoint": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/722864/everyday-roastery-coffee-dh-kitchen-business-bay-sol-avenue?aid=1280",
+  "params": {
+   "restaurant_url": "https://www.talabat.com/uae/restaurant/722864/everyday-roastery-coffee-dh-kitchen-business-bay-sol-avenue?aid=1280"
+  },
+  "payload": {
+   "request_log": {
+    "requests_url": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/722864/everyday-roastery-coffee-dh-kitchen-business-bay-sol-avenue?aid=1280",
+    "request_time": "2026-07-22 01:11:54.856135",
+    "request_process_time": "1.1142938137054443",
+    "statusCode": 200
+   },
+   "Message": "This is not restaurant page (Talabat)."
+  },
+  "statusCode": 200,
+  "createdAt": {
+   "$date": "2026-07-22T08:11:56.249Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-22T08:11:56.249Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a607b52a08982f2261e39dd"
+  },
+  "domain": "talabat",
+  "endpoint": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/708121/koobideh-fusion?aid=1280",
+  "params": {
+   "restaurant_url": "https://www.talabat.com/uae/restaurant/708121/koobideh-fusion?aid=1280"
+  },
+  "payload": {
+   "request_log": {
+    "requests_url": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/708121/koobideh-fusion?aid=1280",
+    "request_time": "2026-07-22 01:11:59.232377",
+    "request_process_time": "2.073439359664917",
+    "statusCode": 200
+   },
+   "results": [
+    {
+     "id": 664815,
+     "name": "Koobideh Fusion",
+     "logo": "https://images.deliveryhero.io/image/talabat/restaurants/Koobideh_Logo638240535422026292.jpg?width=180",
+     "latitude": "25.157688111539898",
+     "longitude": "55.29507594232819",
+     "rate": 4.1,
+     "totalReviews": 0,
+     "totalRatings": 100,
+     "deliveryFee": "9",
+     "DeliveryTime": "30-45 mins",
+     "Minimum Order": 1,
+     "Restaurant Address": "Nad Al Sheba 1",
+     "City": "Dubai",
+     "Contact": "00000-00000",
+     "outletCode": 708121,
+     "category": [
+      {
+       "category_id": 2583617858,
+       "category_name": "Offers",
+       "items": [
+        {
+         "item_id": 2692398683,
+         "item_name": "Lamb Sulemani Karahi Half",
+         "description": "Slow cooked lamb in a rich gravy, seasoned with salt and black pepper for a melt in your mouth experience",
+         "price": 50.80000076293945,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/550ddf0c-aaac-4b4e-9659-8b6f60b3e9f2.jpg"
+        },
+        {
+         "item_id": 2692445738,
+         "item_name": "Lamb Sulemani Karahi Full",
+         "description": "Slow cooked lamb in a rich gravy, seasoned with salt and black pepper for a melt in your mouth experience",
+         "price": 90.70000305175782,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/156186e9-646c-45a7-bbba-af99ea89e990.jpg"
+        },
+        {
+         "item_id": 2583617858,
+         "item_name": "Tomato sauce ",
+         "description": "Rich and flavorful tomato sauce made from ripe tomatoes and aromatic herbs Perfect as an addition to your favorite dishes",
+         "price": 0.5,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/431a51c5-8338-4e9f-a928-4a45946864b6.jpg"
+        }
+       ]
+      },
+      {
+       "category_id": 2692445738,
+       "category_name": "Karahi ",
+       "items": [
+        {
+         "item_id": 2692398683,
+         "item_name": "Lamb Sulemani Karahi Half",
+         "description": "Slow cooked lamb in a rich gravy, seasoned with salt and black pepper for a melt in your mouth experience",
+         "price": 50.80000076293945,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/550ddf0c-aaac-4b4e-9659-8b6f60b3e9f2.jpg"
+        },
+        {
+         "item_id": 2692445738,
+         "item_name": "Lamb Sulemani Karahi Full",
+         "description": "Slow cooked lamb in a rich gravy, seasoned with salt and black pepper for a melt in your mouth experience",
+         "price": 90.70000305175782,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/156186e9-646c-45a7-bbba-af99ea89e990.jpg"
+        }
+       ]
+      },
+      {
+       "category_id": 2583617858,
+       "category_name": "Add On",
+       "items": [
+        {
+         "item_id": 2583617858,
+         "item_name": "Tomato sauce ",
+         "description": "Rich and flavorful tomato sauce made from ripe tomatoes and aromatic herbs Perfect as an addition to your favorite dishes",
+         "price": 0.5,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/708121/PRODUCT/431a51c5-8338-4e9f-a928-4a45946864b6.jpg"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "statusCode": 200,
+  "createdAt": {
+   "$date": "2026-07-22T08:12:02.309Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-22T08:12:02.309Z"
+  },
+  "__v": 0
+ },
+ {
+  "_id": {
+   "$oid": "6a6081fea08982f2261e78a9"
+  },
+  "domain": "talabat",
+  "endpoint": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/726728/bait-al-zain-mandi-al-twar?aid=1280",
+  "params": {
+   "restaurant_url": "https://www.talabat.com/uae/restaurant/726728/bait-al-zain-mandi-al-twar?aid=1280"
+  },
+  "payload": {
+   "request_log": {
+    "requests_url": "https://xb-3748-restaurants-dataapi.xbyteapi.com/restaurant_menu/?api_key=REDACTED&domain=talabat&restaurant_url=https://www.talabat.com/uae/restaurant/726728/bait-al-zain-mandi-al-twar?aid=1280",
+    "request_time": "2026-07-22 01:40:25.370044",
+    "request_process_time": "2.6216797828674316",
+    "statusCode": 200
+   },
+   "results": [
+    {
+     "id": 675664,
+     "name": "Bait Al Zain Mandi",
+     "logo": "https://images.deliveryhero.io/image/talabat/restaurants/52f98f6286ac4a259a85be5cb638460499010533977.jpg?width=180",
+     "latitude": "25.2686875",
+     "longitude": "55.3748125",
+     "rate": 4.5,
+     "totalReviews": 0,
+     "totalRatings": 500,
+     "deliveryFee": "9",
+     "DeliveryTime": "40-60 mins",
+     "Minimum Order": 0,
+     "Restaurant Address": "Al Qusais 1",
+     "City": "Dubai",
+     "Contact": "00000-00000",
+     "outletCode": 726728,
+     "category": [
+      {
+       "category_id": 932257172,
+       "category_name": "Picks for you 🔥",
+       "items": [
+        {
+         "item_id": 98290037,
+         "item_name": "GRILLED HAMOUR FILLET",
+         "description": "Fresh hamour fish fillet grilled to perfection served with salad, chips, hummus, garlic, and bread",
+         "price": 45,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638706562865509208"
+        },
+        {
+         "item_id": 932257172,
+         "item_name": "Grilled Prawns",
+         "description": "Prawns marinated with special flavor and cooked on charcoal served with hummus, garlic, chips, salads and bread",
+         "price": 62,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/726728/product/932257172/4e14a23e-5f25-42f9-9737-c6e41c5fdb47.jpg"
+        }
+       ]
+      },
+      {
+       "category_id": 97856497,
+       "category_name": "MANDI",
+       "items": [
+        {
+         "item_id": 97856493,
+         "item_name": "Hamour Fillet Fry or grill Mandi",
+         "description": "Hamour fish fillet served fried or grilled with aromatic rice.",
+         "price": 46,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638669416347913950"
+        },
+        {
+         "item_id": 97856497,
+         "item_name": "Prawns Mandi",
+         "description": "Succulent prawns cooked with fragrant rice and traditional spices.",
+         "price": 59,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638669440922320597"
+        }
+       ]
+      },
+      {
+       "category_id": 98290037,
+       "category_name": "GRILL ITEMS",
+       "items": [
+        {
+         "item_id": 932257172,
+         "item_name": "Grilled Prawns",
+         "description": "Prawns marinated with special flavor and cooked on charcoal served with hummus, garlic, chips, salads and bread",
+         "price": 62,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/global-menu-service/TB_AE/vendor/726728/product/932257172/4e14a23e-5f25-42f9-9737-c6e41c5fdb47.jpg"
+        },
+        {
+         "item_id": 98290037,
+         "item_name": "GRILLED HAMOUR FILLET",
+         "description": "Fresh hamour fish fillet grilled to perfection served with salad, chips, hummus, garlic, and bread",
+         "price": 45,
+         "rating": 0,
+         "image": "https://images.deliveryhero.io/image/talabat/MenuItems/mmw_638706562865509208"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "statusCode": 200,
+  "createdAt": {
+   "$date": "2026-07-22T08:40:30.213Z"
+  },
+  "updatedAt": {
+   "$date": "2026-07-22T08:40:30.213Z"
+  },
+  "__v": 0
+ }
+]
