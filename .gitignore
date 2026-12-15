@@ -22,3 +22,7 @@ lerna-debug.log*
 # temp directory
 .temp
 .tmp
+
+# Provider sample dumps: they embed a live provider api_key, never commit them.
+data/*.json
+coverage
